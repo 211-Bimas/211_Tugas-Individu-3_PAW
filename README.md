@@ -52,3 +52,4 @@ Note: Jalankan keduanya simultaneously! Jadi menggunakan 2 terminal untuk masing
 
 **Database:**
 <img width="1478" height="268" alt="Database" src="https://github.com/user-attachments/assets/818509b0-4887-43a4-8444-dfe8802fa462" />
+
